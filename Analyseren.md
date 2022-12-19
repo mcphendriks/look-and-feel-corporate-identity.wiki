@@ -3,4 +3,5 @@ Als buurtbewoner van Amsterdam Oost wil ik een stekje kunnen toevoegen met behul
 
 
 [HTML Form element](https://html.spec.whatwg.org/multipage/forms.html#the-form-element)
+<br>
 [HTML type attribute type text](https://html.spec.whatwg.org/multipage/input.html#text-(type=text)-state-and-search-state-(type=search))
