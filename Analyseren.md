@@ -6,11 +6,11 @@ Als buurtbewoner van Amsterdam Oost wil ik een stekje kunnen toevoegen met behul
 <br>
 [HTML label element](https://html.spec.whatwg.org/multipage/forms.html#the-label-element)
 <br>
-[HTML type attribute type text](https://html.spec.whatwg.org/multipage/input.html#text-(type=text)-state-and-search-state-(type=search))
+[HTML type attribute text state](https://html.spec.whatwg.org/multipage/input.html#text-(type=text)-state-and-search-state-(type=search))
 <br>
 [HTML Textarea element](https://html.spec.whatwg.org/multipage/form-elements.html#the-textarea-element)
 <br>
-[HTML Submit button state](https://html.spec.whatwg.org/multipage/input.html#submit-button-state-(type=submit))
+[HTML type attribute Submit button state](https://html.spec.whatwg.org/multipage/input.html#submit-button-state-(type=submit))
 <br>
 [Html Form-name attribute](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#naming-form-controls:-the-name-attribute)
 
