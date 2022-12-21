@@ -12,7 +12,7 @@ Als buurtbewoner van Amsterdam Oost wil ik een stekje kunnen toevoegen met behul
 <br>
 [HTML type attribute Submit button state](https://html.spec.whatwg.org/multipage/input.html#submit-button-state-(type=submit))
 <br>
-[Html Form-name attribute](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#naming-form-controls:-the-name-attribute)
+[HTML Form-name attribute](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#naming-form-controls:-the-name-attribute)
 
 
 ### CSS Material
