@@ -9,6 +9,7 @@
 Zie bovenstaande code, ik heb geprobeerd om de code zo dry mogelijk te maken, maar als ik de flex-columns displayed, dan behoudt de posities zich niet in het veld. 
 
 De live-code weergeeft het logo niet ->
+
 <img width="209" alt="Screenshot 2023-01-05 at 19 00 33" src="https://user-images.githubusercontent.com/106346778/210865051-73bc6e52-7d98-404f-9865-d0f4ed360289.png">
 
 
