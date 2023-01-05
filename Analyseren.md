@@ -1,5 +1,10 @@
 ### User Story
-Als buurtbewoner van Amsterdam Oost wil ik een stekje kunnen toevoegen met behulp van een formulier
+Als buurtbewoner van Amsterdam Oost wil ik een stekje kunnen toevoegen met behulp van een formulier.
+
+#### Proces
+Tijdens de analysefase heb ik me gericht op het zo eenvoudig mogelijk ontwerpen van mijn webpagina's om de huisstijl van de buurtcampus te behouden. Ik heb geprobeerd de elementen te beperken, zoals tekstblokken, knoppen en niet te veel UI-animaties. De lettergroottes, zoals weergegeven in de "levende stijlgids'' behouden, om consistentie en meer eenvoud te creëren. Dit omdat de lettergroottes kunnen afleiding op de pagina. Bij het gebruik van kleuren heb ik gekeken naar het contrast daarnaast heb ik effectief witruimte gebruikt om een ​​schone en georganiseerde look te creëren.
+
+
 
 ### HTML Material
 [HTML Form element](https://html.spec.whatwg.org/multipage/forms.html#the-form-element)
@@ -15,5 +20,5 @@ Als buurtbewoner van Amsterdam Oost wil ik een stekje kunnen toevoegen met behul
 [HTML Form-name attribute](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#naming-form-controls:-the-name-attribute)
 
 
-### CSS Material
+
 
