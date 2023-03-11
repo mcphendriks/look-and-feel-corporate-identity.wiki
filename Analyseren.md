@@ -4,6 +4,20 @@ Als buurtbewoner van Amsterdam Oost wil ik een stekje kunnen toevoegen met behul
 #### Proces
 Tijdens de analysefase heb ik me gericht op het zo eenvoudig mogelijk ontwerpen van mijn webpagina's om de huisstijl van de buurtcampus te behouden. Ik heb geprobeerd de elementen te beperken, zoals tekstblokken, knoppen en niet te veel UI-animaties. De lettergroottes, zoals weergegeven in de "levende stijlgids'' behouden, om consistentie en meer eenvoud te creëren. Dit omdat de lettergroottes kunnen afleiding op de pagina. Bij het gebruik van kleuren heb ik gekeken naar het contrast daarnaast heb ik effectief witruimte gebruikt om een ​​schone en georganiseerde look te creëren.
 
+## Interface audit 
+Tijdens het maken van de interface audit hebben wij "Figma" gebruikt om gecategoriseerde screenshots in te plaatsen. 
+Eerst heeft iedereen individueel screenshots gemaakt van ieder z'n eigen page. Vervolgens zijn de screenshots gecategoriseerde. 
+
+_individuele screenshots_
+
+<img width="698" alt="Screenshot 2022-11-15 at 12 12 04" src="https://user-images.githubusercontent.com/106346778/201905781-637a5a2c-393b-447a-8e70-f282d3a030b5.png">
+
+_gecategoriseerde screenshots_
+
+<img width="451" alt="Screenshot 2022-11-15 at 12 17 26" src="https://user-images.githubusercontent.com/106346778/201906855-06d2615d-71c5-4b09-83dc-863f9e9ecc32.png">
+
+
+
 ### User story: 
 Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier.
 
