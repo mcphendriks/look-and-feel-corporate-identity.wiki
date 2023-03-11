@@ -12,5 +12,12 @@ De live-code weergeeft het logo niet ->
 
 <img width="209" alt="Screenshot 2023-01-05 at 19 00 33" src="https://user-images.githubusercontent.com/106346778/210865051-73bc6e52-7d98-404f-9865-d0f4ed360289.png">
 
+**Presentatie opdrachtgever:**
+Na de integratie is de website live getest en ook gepresenteerd aan onze opdrachtgever van Buurtcampus Oost.
+De opdrachtgever was erg tevreden en vond mijn webpagina kenmerkend aan de Buurtcampus
+
+
+
+
 
 
